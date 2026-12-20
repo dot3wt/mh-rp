@@ -1,5 +1,23 @@
 [
   {
+    "name": "Tachiyomi: BlackToon",
+    "pkg": "eu.kanade.tachiyomi.extension.ko.blacktoon",
+    "apk": "tachiyomi-ko.blacktoon-v1.6.4.apk",
+    "lang": "ko",
+    "code": 106004,
+    "version": "1.6.4",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "블랙툰",
+        "lang": "ko",
+        "id": "7080800841003944426",
+        "baseUrl": "https://blacktoon571.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Tachiyomi: NewToki / ManaToki",
     "pkg": "eu.kanade.tachiyomi.extension.ko.newtoki",
     "apk": "tachiyomi-ko.newtoki-v1.4.35-release.apk",
@@ -27,10 +45,10 @@
   {
     "name": "Tachiyomi: 11toon",
     "pkg": "eu.kanade.tachiyomi.extension.ko.toon11",
-    "apk": "tachiyomi-ko.toon11-v1.4.1-release.apk",
+    "apk": "tachiyomi-ko.toon11-v1.6.3.apk",
     "lang": "ko",
-    "code": 1,
-    "version": "1.4.1",
+    "code": 106003,
+    "version": "1.6.3",
     "nsfw": 1,
     "sources": [
       {
@@ -45,17 +63,17 @@
   {
     "name": "Tachiyomi: Toonkor",
     "pkg": "eu.kanade.tachiyomi.extension.ko.toonkor",
-    "apk": "tachiyomi-ko.toonkor-v1.4.6-release.apk",
+    "apk": "tachiyomi-ko.toonkor-v1.6.15.apk",
     "lang": "ko",
-    "code": 6,
-    "version": "1.4.6",
+    "code": 106015,
+    "version": "1.6.15",
     "nsfw": 0,
     "sources": [
       {
         "name": "Toonkor",
         "lang": "ko",
         "id": "6596496791271983268",
-        "baseUrl": "https://tkor117.com",
+        "baseUrl": "https://018.toonkor.net",
         "versionId": 1
       }
     ]
