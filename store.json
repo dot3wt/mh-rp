@@ -1,0 +1,131 @@
+{
+  "name": "dot3wt",
+  "badgeLabel": "DOT",
+  "signingKey": "74796eceafd69f3f09fc9eee11236980df4b638a977cf98f19d948a4a8732367",
+  "contact": {
+    "website": "https://github.com/dot3wt"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "BlackToon",
+        "packageName": "eu.kanade.tachiyomi.extension.ko.blacktoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.blacktoon-v1.6.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.blacktoon.png",
+          "jarUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/jar/tachiyomi-ko.blacktoon-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7080800841003944426",
+            "name": "블랙툰",
+            "language": "ko",
+            "homeUrl": "https://blacktoon571.com"
+          }
+        ]
+      },
+      {
+        "name": "NewToki / ManaToki",
+        "packageName": "eu.kanade.tachiyomi.extension.ko.newtoki",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.newtoki-v1.4.35-release.apk",
+          "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.newtoki.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": "35",
+        "versionName": "1.4.35",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2526381983439079467",
+            "name": "ManaToki",
+            "language": "ko",
+            "homeUrl": "https://mato03.com"
+          },
+          {
+            "id": "1977818283770282459",
+            "name": "NewToki",
+            "language": "ko",
+            "homeUrl": "https://newto03.com"
+          }
+        ]
+      },
+      {
+        "name": "11toon",
+        "packageName": "eu.kanade.tachiyomi.extension.ko.toon11",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.toon11-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.toon11.png",
+          "jarUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/jar/tachiyomi-ko.toon11-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8796296375202334266",
+            "name": "11toon",
+            "language": "ko",
+            "homeUrl": "https://www.11toon.com"
+          }
+        ]
+      },
+      {
+        "name": "Toonkor",
+        "packageName": "eu.kanade.tachiyomi.extension.ko.toonkor",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.toonkor-v1.6.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.toonkor.png",
+          "jarUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/jar/tachiyomi-ko.toonkor-v1.6.15.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6596496791271983268",
+            "name": "Toonkor",
+            "language": "ko",
+            "homeUrl": "https://018.toonkor.net",
+            "mirrorUrls": [
+              "https://018.toonkor.net",
+              "https://018.funbe.org"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wolf.com",
+        "packageName": "eu.kanade.tachiyomi.extension.ko.wolfdotcom",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.wolfdotcom-v1.4.4-release.apk",
+          "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.wolfdotcom.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": "4",
+        "versionName": "1.4.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5583626852311652499",
+            "name": "늑대닷컴 - 웹툰",
+            "language": "ko",
+            "homeUrl": "https://wfwf552.com"
+          },
+          {
+            "id": "7074060458114951398",
+            "name": "늑대닷컴 - 만화책",
+            "language": "ko",
+            "homeUrl": "https://wfwf552.com"
+          }
+        ]
+      }
+    ]
+  }
+}
