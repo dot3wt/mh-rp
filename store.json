@@ -104,32 +104,32 @@
         "name": "Wolf.com",
         "packageName": "eu.kanade.tachiyomi.extension.ko.wolfdotcom",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.wolfdotcom-v1.6.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/apk/tachiyomi-ko.wolfdotcom-v1.6.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/icon/eu.kanade.tachiyomi.extension.ko.wolfdotcom.png",
-          "jarUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/jar/tachiyomi-ko.wolfdotcom-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/dot3wt/mh-rp/repo/jar/tachiyomi-ko.wolfdotcom-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5583626852311652499",
             "name": "늑대닷컴 - 웹툰",
             "language": "ko",
-            "homeUrl": "https://wfwf563.com"
+            "homeUrl": "https://wfwf567.com"
           },
           {
             "id": "7074060458114951398",
             "name": "늑대닷컴 - 만화책",
             "language": "ko",
-            "homeUrl": "https://wfwf563.com"
+            "homeUrl": "https://wfwf567.com"
           },
           {
             "id": "4225505094399546613",
             "name": "늑대닷컴 - 포토툰",
             "language": "ko",
-            "homeUrl": "https://wfwf563.com"
+            "homeUrl": "https://wfwf567.com"
           }
         ]
       }
